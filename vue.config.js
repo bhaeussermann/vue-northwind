@@ -2,7 +2,7 @@ module.exports = {
   devServer: {
     proxy: {
       '^/api': {
-        target: 'https://northwind-api.onrender.com',
+        target: 'https://northwind-api-pi.vercel.app',
         pathRewrite: { '^/api' : '' }
       }
     }
