@@ -59,8 +59,8 @@ export function initialize() {
     }
   });
 
-  injector.service('errorService', ErrorService);
-  injector.service('employeesService', EmployeesService);
+  injector.service('errorService', [], ErrorService);
+  injector.service('employeesService', [], EmployeesService);
 
   Vue.component('edit-employee', EditEmployee);
 
